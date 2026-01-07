@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Delight — магазин сладостей</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍫</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="#" class="logo">
+                    <i class="fas fa-candy-cane"></i>
+                    <span>Sweet Delight</span>
+                </a>
+                
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#" class="nav__link active">Главная</a></li>
+                        <li class="nav__item"><a href="#categories" class="nav__link">Каталог</a></li>
+                        <li class="nav__item"><a href="#products" class="nav__link">Популярное</a></li>
+                        <li class="nav__item"><a href="#promo" class="nav__link">Акции</a></li>
+                        <li class="nav__item"><a href="#about" class="nav__link">О нас</a></li>
+                        <li class="nav__item"><a href="#contact" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header__actions">
+                    <button class="btn-icon" aria-label="Поиск">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="btn-icon" aria-label="Избранное">
+                        <i class="fas fa-heart"></i>
+                    </button>
+                    <button class="btn-icon btn-cart" aria-label="Корзина">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">2</span>
+                    </button>
+                    <button class="menu-toggle" aria-label="Меню">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+   <!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero__content">
+            <h1 class="hero__title">Сладости, которые делают день лучше</h1>
+            <p class="hero__subtitle">Натуральные ингредиенты, ручная работа и любовь в каждой конфете</p>
+            <a href="#categories" class="btn btn-primary">Перейти в каталог</a>
+        </div>
+        
+        <div class="hero__carousel">
+            <!-- Карусель популярных товаров -->
+            <div class="carousel-container">
+                <div class="carousel-slide active">
+                    <div class="carousel-product">
+                        <div class="carousel-product__image chocolate-carousel-img"></div>
+                        <div class="carousel-product__content">
+                            <h3 class="carousel-product__title">Шоколад "Бельгийская ночь"</h3>
+                            <p class="carousel-product__desc">Горький шоколад с 85% какао</p>
+                            <div class="carousel-product__footer">
+                                <span class="carousel-product__price">450 ₽</span>
+                                <button class="btn btn-cart-add carousel-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-slide">
+                    <div class="carousel-product">
+                        <div class="carousel-product__image candies-carousel-img"></div>
+                        <div class="carousel-product__content">
+                            <h3 class="carousel-product__title">Ассорти конфет "Радость"</h3>
+                            <p class="carousel-product__desc">Шоколадные конфеты с разными начинками</p>
+                            <div class="carousel-product__footer">
+                                <span class="carousel-product__price">620 ₽</span>
+                                <button class="btn btn-cart-add carousel-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-slide">
+                    <div class="carousel-product">
+                        <div class="carousel-product__image bar-carousel-img"></div>
+                        <div class="carousel-product__content">
+                            <h3 class="carousel-product__title">Батончик "Ореховый рай"</h3>
+                            <p class="carousel-product__desc">С арахисом, миндалем и нутеллой</p>
+                            <div class="carousel-product__footer">
+                                <span class="carousel-product__price">
+                                    <span class="old-price">180 ₽</span>
+                                    <span class="new-price">153 ₽</span>
+                                </span>
+                                <button class="btn btn-cart-add carousel-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-slide">
+                    <div class="carousel-product">
+                        <div class="carousel-product__image gift-carousel-img"></div>
+                        <div class="carousel-product__content">
+                            <h3 class="carousel-product__title">Подарочный набор "Сладости мира"</h3>
+                            <p class="carousel-product__desc">Шоколад и конфеты из разных стран</p>
+                            <div class="carousel-product__footer">
+                                <span class="carousel-product__price">1 250 ₽</span>
+                                <button class="btn btn-cart-add carousel-btn">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Навигация карусели -->
+            <div class="carousel-nav">
+                <button class="carousel-prev" aria-label="Предыдущий слайд">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-dots">
+                    <span class="carousel-dot active" data-slide="0"></span>
+                    <span class="carousel-dot" data-slide="1"></span>
+                    <span class="carousel-dot" data-slide="2"></span>
+                    <span class="carousel-dot" data-slide="3"></span>
+                </div>
+                <button class="carousel-next" aria-label="Следующий слайд">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Категории товаров</h2>
+            <p class="section-subtitle">Выберите ваши любимые сладости</p>
+            
+            <div class="categories__grid">
+                <div class="category-card">
+                    <div class="category-card__icon chocolate">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3 class="category-card__title">Шоколад</h3>
+                    <p class="category-card__desc">Молочный, горький, белый, с начинкой</p>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-card__icon candies">
+                        <i class="fas fa-candy"></i>
+                    </div>
+                    <h3 class="category-card__title">Конфеты</h3>
+                    <p class="category-card__desc">Шоколадные, карамель, жевательные</p>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-card__icon bars">
+                        <i class="fas fa-chocolate-bar"></i>
+                    </div>
+                    <h3 class="category-card__title">Батончики</h3>
+                    <p class="category-card__desc">С орехами, нутеллой, кокосом</p>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-card__icon gifts">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3 class="category-card__title">Подарочные наборы</h3>
+                    <p class="category-card__desc">Для любого праздника и повода</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Популярные товары</h2>
+            <p class="section-subtitle">Самые любимые сладости наших покупателей</p>
+            
+            <div class="products__grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <div class="product-img chocolate-img"></div>
+                        <span class="product-badge">Хит</span>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Шоколад "Бельгийская ночь"</h3>
+                        <p class="product-card__desc">Горький шоколад с 85% какао</p>
+                        <div class="product-card__footer">
+                            <span class="product-price">450 ₽</span>
+                            <button class="btn btn-cart-add">
+                                <i class="fas fa-shopping-cart"></i> В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <div class="product-img candies-img"></div>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Ассорти конфет "Радость"</h3>
+                        <p class="product-card__desc">Шоколадные конфеты с разными начинками</p>
+                        <div class="product-card__footer">
+                            <span class="product-price">620 ₽</span>
+                            <button class="btn btn-cart-add">
+                                <i class="fas fa-shopping-cart"></i> В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <div class="product-img bar-img"></div>
+                        <span class="product-badge sale">Скидка 15%</span>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Батончик "Ореховый рай"</h3>
+                        <p class="product-card__desc">С арахисом, миндалем и нутеллой</p>
+                        <div class="product-card__footer">
+                            <span class="product-price">
+                                <span class="old-price">180 ₽</span>
+                                <span class="new-price">153 ₽</span>
+                            </span>
+                            <button class="btn btn-cart-add">
+                                <i class="fas fa-shopping-cart"></i> В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <div class="product-img gift-img"></div>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Подарочный набор "Сладости мира"</h3>
+                        <p class="product-card__desc">Шоколад и конфеты из разных стран</p>
+                        <div class="product-card__footer">
+                            <span class="product-price">1 250 ₽</span>
+                            <button class="btn btn-cart-add">
+                                <i class="fas fa-shopping-cart"></i> В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <div class="product-img chocolate-img-2"></div>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Белый шоколад "Молочная сказка"</h3>
+                        <p class="product-card__desc">С кусочками ванили и кокосовой стружкой</p>
+                        <div class="product-card__footer">
+                            <span class="product-price">390 ₽</span>
+                            <button class="btn btn-cart-add">
+                                <i class="fas fa-shopping-cart"></i> В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <div class="product-img candies-img-2"></div>
+                        <span class="product-badge new">Новинка</span>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Карамель "Фруктовый микс"</h3>
+                        <p class="product-card__desc">Натуральная карамель с соком ягод</p>
+                        <div class="product-card__footer">
+                            <span class="product-price">280 ₽</span>
+                            <button class="btn btn-cart-add">
+                                <i class="fas fa-shopping-cart"></i> В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo" id="promo">
+        <div class="container">
+            <div class="promo__content">
+                <h2 class="promo__title">Специальное предложение!</h2>
+                <p class="promo__desc">Закажите на сумму от 3000 ₽ и получите скидку 20% на весь заказ</p>
+                <p class="promo__code">Используйте промокод: <span>SWEET20</span></p>
+                <a href="#products" class="btn btn-promo">Получить скидку</a>
+            </div>
+            <div class="promo__image">
+                <div class="promo-img-placeholder">
+                    <i class="fas fa-percentage"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="about">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <p class="section-subtitle">Мы заботимся о каждом клиенте</p>
+            
+            <div class="features__grid">
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 class="feature-card__title">Быстрая доставка</h3>
+                    <p class="feature-card__desc">Доставляем заказы в день оформления по Москве и в течение 2-3 дней по России</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="feature-card__title">Натуральные ингредиенты</h3>
+                    <p class="feature-card__desc">Используем только качественные и натуральные продукты без искусственных добавок</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3 class="feature-card__title">Лучшие цены</h3>
+                    <p class="feature-card__desc">Прямые поставки от производителей позволяют предлагать выгодные цены</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="feature-card__title">Отличные отзывы</h3>
+                    <p class="feature-card__desc">Более 10 000 довольных клиентов и 98% положительных отзывов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__col">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fas fa-candy-cane"></i>
+                        <span>Sweet Delight</span>
+                    </a>
+                    <p class="footer__desc">Магазин самых вкусных сладостей с 2015 года. Делаем дни слаще!</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="ВКонтакте">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer__col">
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Главная</a></li>
+                        <li><a href="#categories" class="footer__link">Каталог</a></li>
+                        <li><a href="#products" class="footer__link">Популярное</a></li>
+                        <li><a href="#promo" class="footer__link">Акции</a></li>
+                        <li><a href="#about" class="footer__link">О нас</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__list">
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Сладкая, д. 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@sweetdelight.ru</li>
+                        <li><i class="fas fa-clock"></i> Ежедневно с 9:00 до 21:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer__col">
+                    <h3 class="footer__title">Подписка на новости</h3>
+                    <p class="footer__desc">Узнавайте первыми о новых поступлениях и акциях</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Ваш email" class="subscribe-input">
+                        <button type="submit" class="btn btn-subscribe">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="copyright">© 2023 Sweet Delight. Все права защищены.</p>
+                <div class="footer__links">
+                    <a href="#" class="footer__link">Политика конфиденциальности</a>
+                    <a href="#" class="footer__link">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
